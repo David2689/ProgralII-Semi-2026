@@ -14,7 +14,7 @@ os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
 
 BASE_DIR = Path(__file__).resolve().parent
 CHAT_DIR = BASE_DIR / "modelo" / "chat"
-DEFAULT_MODEL_PATH = BASE_DIR / "modelo" / "conversor de celcius.keras"
+DEFAULT_MODEL_PATH = BASE_DIR / "modelo" / "chat" / "datos_temperatura.keras"
 MAX_BODY_BYTES = 10_240
 
 STATIC_FILES = {
