@@ -1,0 +1,45 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.converter-card {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.converter-header {
+  background: linear-gradient(120deg, #0d6efd 0%, #0a58ca 55%, #4f46e5 100%);
+}
+
+.result-panel {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.result-panel.temp-cold {
+  border-color: #93c5fd;
+  background-color: #eff6ff;
+}
+
+.result-panel.temp-mild {
+  border-color: #86efac;
+  background-color: #f0fdf4;
+}
+
+.result-panel.temp-warm {
+  border-color: #fcd34d;
+  background-color: #fffbeb;
+}
+
+.result-panel.temp-hot {
+  border-color: #fca5a5;
+  background-color: #fef2f2;
+}
+
+.preset-btn {
+  border-radius: 999px;
+}
